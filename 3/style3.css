@@ -1,0 +1,394 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container header{
+    display: flex;
+    background-color: red;
+    height: 60px;
+    width: 100%;
+    justify-content: space-between;
+}
+header .btn1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .btn2{
+    display: flex;
+    align-items:center;
+}
+header .btn3{
+    display: flex;
+}
+header .btn1 button{
+    background-color: #ffff;
+    color: red;
+    border: none;
+    border-radius: 8px;
+   width: 200px;
+   height: 40px;
+   margin: 10px;
+}
+header .btn1 h1{
+    font-size: 18px;
+    color:#fff;
+    margin-left: 20px;
+    margin-top: -0.2px;
+}
+header .btn2 h1{
+  color:#fff;
+  font-size: 28px;
+  margin-right: 20px;
+  margin-top: -5px;
+}
+header .btn2 button{
+    background-color: red;
+    border: 1px solid #fff;
+    border-radius:8px;
+    width: 200px;
+    height: 40px;
+    color:#fff;
+    margin-right: 20px;
+}
+header .btn2 h2{
+    color:#fff;
+    font-weight: 100;
+    margin: 10px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 10px 20px;
+  background-color: white;
+  gap: 20px;
+  margin-top: 20px;
+  margin-bottom: 70px;
+
+}
+
+.logo {
+  color: #e50040;
+  font-weight: bold;
+  font-size: 28px;
+}
+
+.catalog-btn {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border: 1px solid black;
+  border-radius: 10px;
+  background: none;
+  cursor: pointer;
+  gap: 8px;
+}
+
+.search-box {
+  flex: 1;
+  display: flex;
+  height: 42px;
+}
+button i{
+    border-radius:10px;
+}
+
+.search-box input {
+
+  border: none;
+  padding: 10px;
+  background-color: #f1f1f1;
+  outline: none;
+  border-radius:10px;
+  width: 700px;
+  margin-left: 200px;
+ 
+}
+
+.search-box button {
+  background-color: #e50040;
+  color: white;
+  border: none;
+  padding: 0 16px;
+  cursor: pointer;
+}
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+  color: #000;
+  position: relative;
+}
+
+.icon-item i {
+  font-size: 18px;
+}
+
+.icon-item .badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: red;
+  color: white;
+  font-size: 10px;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  text-align: center;
+  line-height: 16px;
+}
+#back{
+    padding: 10px 30px;
+     margin-top: 30px;
+      background-color: red;
+      font-size: 20px;
+      text-decoration: none; 
+      list-style: none;
+
+      color: black;
+      border: none;
+      border-radius: 10px;
+}
+#black a{
+  text-decoration: none;
+}
+
+
+
+
+.product-container {
+  display: flex;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.product-gallery {
+  flex: 1;
+}
+
+.main-image {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 10px;
+}
+
+.thumbnail-row {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.thumbnail {
+  width: 70px;
+  height: 70px;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.thumbnail.active {
+  border-color: crimson;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-info h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.memory-options,
+.color-options {
+  margin-bottom: 20px;
+}
+
+.memory-options .options button,
+.color-options .colors .color-sample {
+  margin: 8px 5px 0 0;
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.color-sample1 {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  background-color: #555;
+}
+.color-sample2 {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  background-color: #ffef88;
+}
+.color-sample3 {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  background-color: #fb2f2f;
+}
+.color-sample4 {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  background-color: #33eefb;
+}
+
+.specs p {
+  margin: 5px 0;
+}
+
+.specs span {
+  color: #555;
+}
+
+.price-section {
+  margin-top: 30px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.price-section h2 {
+  color: #222;
+  font-size: 28px;
+}
+
+.installment {
+  font-weight: bold;
+  color: #d00028;
+}
+
+.buttons {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.buttons button {
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-to-cart {
+  background-color: #00b050;
+  color: white;
+}
+
+.buy-now {
+  background-color: #fff;
+  border: 2px solid black;
+}
+
+.installment-buy {
+  background-color: #d00028;
+  color: white;
+}
+
+.store {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+/* --- TRANSITION umumiy --- */
+button,
+.thumbnail,
+.color-sample1,
+.color-sample2,
+.color-sample3,
+.color-sample4,
+.add-to-cart,
+.buy-now,
+.installment-buy,
+#back,
+.catalog-btn,
+.search-box button {
+  transition: all 0.3s ease;
+}
+
+/* --- Thumbnail rasmlar --- */
+.thumbnail:hover {
+  transform: scale(1.1);
+  border-color: crimson;
+}
+
+/* --- Asosiy rasm (hoverda ozgina kattalashadi) --- */
+.main-image {
+  transition: transform 0.4s ease;
+}
+.main-image:hover {
+  transform: scale(1.03);
+}
+
+/* --- Button hover effektlari --- */
+header .btn1 button:hover {
+  background-color: #ffdada;
+  color: darkred;
+}
+header .btn2 button:hover {
+  background-color: white;
+  color: red;
+  border: 1px solid red;
+}
+#back:hover {
+  background-color: #ff3c3c;
+  color: white;
+}
+
+.catalog-btn:hover {
+  background-color: #e50040;
+  color: white;
+  border-color: #e50040;
+}
+
+.search-box button:hover {
+  background-color: #c7003a;
+}
+
+/* --- Savatcha, hozir sotib olish, bo‘lib to‘lash --- */
+.add-to-cart:hover {
+  background-color: #009743;
+}
+.buy-now:hover {
+  background-color: black;
+  color: white;
+}
+.installment-buy:hover {
+  background-color: #a00020;
+}
+
+/* --- Rang tanlash hover --- */
+.color-sample1:hover,
+.color-sample2:hover,
+.color-sample3:hover,
+.color-sample4:hover {
+  transform: scale(1.1);
+  border: 2px solid #333;
+}
+
+/* --- Xotira variantlari --- */
+.memory-options .options button:hover {
+  background-color: #f1f1f1;
+  border-color: #888;
+}
+
